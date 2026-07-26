@@ -21,16 +21,14 @@ Ahsanullah University of Science and Technology, Dhaka, Bangladesh
 ### PREPRINTS & RESEARCH PAPERS UNDER REVIEW
 **Conference Paper &nbsp;·&nbsp; Under review at ICCIT 2026**  
 **Embedding-Driven Wind Forecasting with Semantic Tokenization, Phase Prediction, and Human-in-the-Loop Review**  
-*Ananto Nayan Bala, et al.*
----
+*Ananto Nayan Bala, et al.*  
 [GitHub](https://github.com/nayanananto/wind-thesis-code)
 
 A wind forecasting system built on NOAA/METAR data that combines LSTM-based speed prediction with compressed semantic representations of wind states. Wind conditions are tokenized into discrete phases, and a GRU model learns to predict upcoming regimes from those tokens. A Human-in-the-Loop interface lets domain experts review, correct, and confirm forecasts — keeping a human in the decision loop for high-stakes outputs. The system also retrieves historically similar wind states and supports live data feeds.
 
 ---
 **Multi-Agent Routing as Set-Valued Prediction: A WildChat Benchmark and Cost-Aware Evaluation**  
-*Ananto Nayan Bala, et al.*
----
+*Ananto Nayan Bala, et al.*  
 [arXiv](https://arxiv.org/abs/2606.28925) &nbsp;·&nbsp; [GitHub](https://anonymous.4open.science/r/multi-agent-routing-D655)
 
 Treats the problem of deciding which AI agents to route a query to as a set-valued prediction task rather than a single-choice classification. A benchmark is built from WildChat conversations, and five routing strategies — KNN, linear multilabel, dependency-aware, encoder-based, and zero-shot LLM — are compared on accuracy, utility, latency, and reproducibility. A cost-aware Weighted Agent Routing (WAR) layer is proposed to balance performance against compute cost.
@@ -44,12 +42,13 @@ Treats the problem of deciding which AI agents to route a query to as a set-valu
 A survey of 40 RAG systems organized not by benchmark rankings but by the design problems each generation of work set out to solve. Six evolutionary groups are identified — covering foundational retrieval architectures, context-window optimization, self-correcting pipelines, graph-based multi-hop reasoning, agentic and domain-specific variants, and efficiency-focused designs. The paper traces a causal thread through the field: what broke in earlier approaches, what insight fixed it, and what gap that fix left open.
 
 ---
-**What Survives Into Context: A Diagnostic for Budget-Constrained Multi-Hop RAG and When Submodular Evidence Packing Improves It**
-*Ananto Nayan Bala*
----
+**What Survives Into Context: A Diagnostic for Budget-Constrained Multi-Hop RAG and When Submodular Packing Improves It**  
+*Ananto Nayan Bala*  
 [arXiv](https://arxiv.org/abs/2607.00725) &nbsp;·&nbsp; [GitHub](https://github.com/nayanananto/Diagnostic-for-Budget-Constrained-Multi-Hop-RAG)
+
 Introduces answer-in-context, a diagnostic showing retrieval-context survival — not raw recall — best predicts RAG answer quality under a fixed reading budget, and a budgeted submodular evidence-packing method that improves accuracy under a defined set of conditions.
 
+---
 
 ### PROJECTS
 
