@@ -5,67 +5,85 @@
 
 ---
 
-### EDUCATION
+### Education
 
-**Bachelor of Science, Computer Science & Engineering** &nbsp;·&nbsp; May 2022 – June 2026  
-Ahsanullah University of Science and Technology, Dhaka, Bangladesh 
+**BSc in Computer Science and Engineering** · May 2022 – August 2026  
+Ahsanullah University of Science and Technology, Dhaka, Bangladesh · **CGPA: 3.82/4.00**
 
----
+### Research interests
 
-### RESEARCH INTEREST
-
-`RAG` &nbsp; `Vector Embeddings` &nbsp; `Semantic Search` &nbsp; `Compression` &nbsp; `Multi-Agent Systems` &nbsp; `LLM`
-
----
-
-### Undergraduate Thesis
-**Conference Paper &nbsp;·&nbsp; Under review at ICCIT 2026**  
-**Embedding-Driven Wind Forecasting with Semantic Tokenization, Phase Prediction, and Human-in-the-Loop Review**  
-*Ananto Nayan Bala, et al.*  
-[GitHub](https://github.com/nayanananto/wind-thesis-code)
-
-A wind forecasting system built on NOAA/METAR data that combines LSTM-based speed prediction with compressed semantic representations of wind states. Wind conditions are tokenized into discrete phases, and a GRU model learns to predict upcoming regimes from those tokens. A Human-in-the-Loop interface lets domain experts review, correct, and confirm forecasts — keeping a human in the decision loop for high-stakes outputs. The system also retrieves historically similar wind states and supports live data feeds.
+`Natural Language Processing` `Large Language Models` `Retrieval-Augmented Generation`  
+`Multi-Agent LLM Systems` `Vector Embeddings` `Compressed Semantic Representations`
 
 ---
 
-### PROJECTS
+### Research experience
 
-**Adversarial Forecasting with LSTM vs GAN-LSTM** &nbsp;·&nbsp; [GitHub](https://github.com/nayanananto/Adversarial-Forecasting-with-LSTM-vs-GAN-LSTM)
+#### Does Quantization Change What Agreement Means? A Paired Audit of Homogeneous LLM Panels
 
-Standard LSTMs tend to produce over-smoothed long-horizon forecasts. This work adds a lightweight discriminator that scores how realistic each prediction looks compared to actual sequences, pushing the LSTM toward outputs that better preserve the structural patterns in the data.
+**Sole author · UncertaiNLP workshop at EMNLP 2026** · [Paper](https://aclanthology.org/2026.uncertainlp-main.37.pdf) · [Code](https://github.com/nayanananto/quantization-and-agreement-of-llm-models)
 
-**Customer Segmentation using PySpark** &nbsp;·&nbsp; [GitHub](https://github.com/nayanananto/Customer-Segmentation-using-PySpark)
+Can we trust an answer more when a language model gives it repeatedly? I compared Qwen and Phi at FP16 and 4-bit NF4 precision using Hugging Face Transformers and bitsandbytes. On GSM8K, quantization made agreement less useful for selecting correct answers. It did not consistently make all responses converge on the same wrong answer.
 
-Applies unsupervised clustering to the Online Retail dataset at scale using PySpark. KMeans and Gaussian Mixture Model (GMM) are run and compared to surface distinct customer groups — distinguishing high-value repeat buyers from low-frequency occasional ones.
+#### Interpretable Semantic Wind-Regime Forecasting with a Controlled Human-in-the-Loop Layer
 
-**Diabetes Prediction — Decision Tree vs KNN** &nbsp;·&nbsp; [GitHub](https://github.com/nayanananto/Diabetes-Prediction)
+**Undergraduate thesis · First author** · [Thesis](https://drive.google.com/file/d/14Z7DFzcl1Jl8SS4A0Uzup_tS-cf64F6V/view?usp=sharing) · [Code](https://github.com/nayanananto/wind-thesis-code) · [Live demo](https://wind-phase-review-demo.onrender.com/)
 
-Side-by-side comparison of a Decision Tree and a K-Nearest Neighbours classifier on a diabetes dataset, evaluating where each model's decision boundaries hold up and where they break down.
+Our system groups real-time wind observations into patterns and predicts how they may change. Users can ask questions about a forecast and compare it with similar conditions in the past.
 
-**Phishing Website Detection** &nbsp;·&nbsp; [GitHub](https://github.com/nayanananto/java-weka-phishing-detection)
+**My contribution:** I designed the architecture, used PCA to compress wind data, grouped patterns with k-means, and evaluated LSTM autoencoder embeddings. I built the interactive application in Python and FastAPI. LangGraph routes requests to tools and keeps track of follow-up questions. LangChain uses forecasts and retrieved observations to ground the LLM’s answers. I deployed the application with Docker.
 
-A WEKA-based ML pipeline that takes raw URLs and decides whether they are phishing attempts or legitimate sites. Beyond classification, the pipeline uncovers hidden clusters in URL structure and generates human-readable rules that explain which patterns signal risk.
+#### Set-Valued Routing for Language Model Agent Systems: A WildChat Benchmark and Cost-Aware Evaluation
+
+**First author · arXiv preprint** · [Paper](https://arxiv.org/abs/2606.28925) · [Code](https://github.com/nayanananto/multi-agent-routing)
+
+We compared semantic retrieval, supervised classifiers, a fine-tuned MPNet encoder, and zero-shot LLM routing across 12 agents and 3,000 WildChat prompts. We measured selection accuracy, latency, and cost. Training on the fixed set of agents improved routing quality.
+
+**My contribution:** I led the routing design and encoder development, contributing about 80% of the work. I treated agent selection as a multi-label prediction task and fine-tuned MPNet with a separate classification head for each agent. The router encodes each prompt, scores agents with a sigmoid function, and selects those whose scores meet the threshold.
+
+### Conference participation
+
+I attended **EMNLP 2026** and presented my paper on quantization and response agreement at the Uncertainty-Aware NLP (UncertaiNLP) workshop.
 
 ---
 
-### AWARDS & ACHIEVEMENTS
+### Projects
 
-| Period | Award |
-|---|---|
-| Ongoing | **Competitive Programming & Problem Solving Excellence — LeetCode** · ~1000 Problems Solved · Top 8% Content Rating · 11 badges milestone, including the 500-day code submission badge. · Expert DSA mastery.  |
-| Fall 24 / Spring 24 / Spring 23 / Fall 22 | **Scholarship for outstanding academic performance** · Tuition waiver for demonstrated academic excellence |
+#### [Multi-Agent Chess AI](https://github.com/nayanananto/Multi-Agent-Chess-AI)
+
+I built a Python system in which GPT-4o mini agents look for chess tactics such as forks, pins, discovered attacks, and mating threats. They review one another’s suggestions and combine their preferences to choose a move.
+
+#### [Autonomous Phishing URL Detection Using Character-Level Transformer Encoding, Self-Supervised Contrastive Pretraining, and Deep Reinforcement Learning](https://github.com/nayanananto/phishing-detection-transformer-dqn)
+
+Our team built a phishing detector that learns character patterns in URLs, compresses them with an autoencoder, and classifies them with a Deep Q-Network (DQN). We evaluated it using accuracy, precision, recall, F1, ROC-AUC, and a confusion matrix.
+
+**My contribution:** I implemented the Transformer with token and positional embeddings and used contrastive pretraining on unlabeled URLs. I also built the DQN training loop with experience replay and target network updates, then integrated both components with the team.
+
+#### [ForkOS: AI Agent for Application Performance Optimization on Linux](https://github.com/nayanananto/forkos)
+
+I developed an LLM agent that uses MCP tools and RAG to find relevant documentation, adjust application settings and Linux resource controls, and measure the effects on CPU usage, memory use, and application performance.
 
 ---
 
-### IMPLEMENTATION SKILLS
+### Honors & achievements
 
-| Category | Tools |
-|---|---|
-| **Programming** | Python 3 (Anaconda), C, C#, Dart, C++, Java, PHP, JavaScript, MATLAB |
-| **Deep Learning Libraries** | PyTorch, NumPy, Scikit-learn, Pandas, TensorFlow-Keras |
-| **Data Processing** | Map-reduce computing, PySpark |
-| **LLM, RAG Libraries** | LangChain, LangGraph, LlamaIndex, Claude Agent SDK, OpenAI |
-| **Embeddings** | Sentence-transformers, Chroma vector database, FAISS |
-| **LLM Agents Implementation & Automation** | Programming Agent context, skills, memory, scope, command |
-| **Agents Integration API Frameworks** | Python-Flask, FastAPI, Uvicorn, Pydantic |
-| **Tools & Platforms** | Git, GPT Codex — Coding Agent, Jupyter Notebook, Docker, VS Code |
+- **Dean’s Honor List** · Ahsanullah University of Science and Technology
+- **Merit scholarships** · I received tuition waivers for four semesters, twice for ranking in the top 5% of my cohort and twice for ranking in the top 10%.
+- **[Competitive programming](https://leetcode.com/u/Amortal/)** · I solved about 1,000 LeetCode problems and reached the top 8% in contest rating.
+
+### Technical skills
+
+| Area | Languages, tools & techniques |
+| :--- | :--- |
+| Programming & OOP | Data structures and algorithms, Python (uv, pip, Anaconda), TypeScript, JavaScript, C, C++, C#, Java, Dart |
+| Modeling & data | PyTorch, TensorFlow/Keras, scikit-learn, NumPy, pandas |
+| Distributed processing | MapReduce, PySpark, Hadoop |
+| LLMs & RAG | LangChain, LangGraph, LlamaIndex, Claude Agent SDK, OpenAI API, Hugging Face Transformers |
+| Embeddings & retrieval | Sentence Transformers, Chroma, FAISS |
+| Agent configuration | Context, memory, skills, scope, commands |
+| Web & APIs | Flask, FastAPI, Uvicorn, Pydantic, SQLAlchemy, ASP.NET Core |
+| Tools & platforms | Git, Codex, Jupyter Notebook, Docker, VS Code |
+
+### Leadership & collaboration
+
+I led my undergraduate thesis team, planned the research, divided tasks, reviewed results with teammates, and brought our work together in the final thesis. I also led teams of three to four on projects in machine learning, deep learning, big data, cybersecurity, and software engineering.
