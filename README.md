@@ -7,7 +7,7 @@
 
 ### Education
 
-**BSc in Computer Science and Engineering** · May 2022 – August 2026  
+**BSc in Computer Science and Engineering** · 2022 - 2026  
 Ahsanullah University of Science and Technology, Dhaka, Bangladesh · **CGPA: 3.82/4.00**
 
 ### Research interests
